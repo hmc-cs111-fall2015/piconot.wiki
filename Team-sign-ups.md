@@ -4,6 +4,6 @@
 | ----------- | ----------- | ----------- | ----------- | ----------- |
 | **Team 1**  |             |             |             | Team 4      |
 | **Team 2**  |    Robin    |   Justis    |             | Team 5      |
-| **Team 3**  |             |             |             | Team 1      |
+| **Team 3**  |    Alex     |   Adam      |             | Team 1      |
 | **Team 4**  |             |             |             | Team 2      |
 | **Team 5**  |             |             |             | Team 3      |
